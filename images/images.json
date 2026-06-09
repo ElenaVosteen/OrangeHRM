@@ -1,0 +1,39 @@
+{
+    "images": [
+        {
+            "id": 1,
+            "name": "attachment_1",
+            "path": "/images/test_1.png",
+            "description": "This file for test 1"
+
+        },
+        {
+            "id": 2,
+            "name": "attachment_2",
+            "path": "/images/test_2.png",
+            "description": "This file for test 2"
+
+        },
+        {
+            "id": 3,
+            "name": "attachment_3",
+            "path": "/images/test_3.png",
+            "description": "This file for test 3"
+
+        },
+        {
+            "id": 4,
+            "name": "attachment_4",
+            "path": "/images/test_4.png",
+            "description": "This file for test 41"
+
+        },
+        {
+            "id": 5,
+            "name": "attachment_5",
+            "path": "/images/test_5.png",
+            "description": "This file for test 51"
+
+        }     
+    ]
+}
